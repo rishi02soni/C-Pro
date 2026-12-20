@@ -9,7 +9,7 @@ A full-stack student administration demo with a **C backend**, SQLite persistenc
 - Dashboard totals: students, active students, courses and present-today count 
 - Attendance marking (Present / Absent / Late), one record per student per date
 - SQLite persistence with foreign keys and WAL mode
-- Responsive interface for desktop, tablet and mobile  
+- Responsive interface for desktop, tablet and mobile   
 
 ## Requirements
 - Linux, macOS, or Windows via WSL2
