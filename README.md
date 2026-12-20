@@ -11,7 +11,7 @@ A full-stack student administration demo with a **C backend**, SQLite persistenc
 - SQLite persistence with foreign keys and WAL mode
 - Responsive interface for desktop, tablet and mobile   
 
-## Requirements
+## Requirements 
 - Linux, macOS, or Windows via WSL2
 - GCC or Clang
 - SQLite development headers/library (`libsqlite3-dev` on Debian/Ubuntu)  
