@@ -14,7 +14,7 @@ A full-stack student administration demo with a **C backend**, SQLite persistenc
 ## Requirements
 - Linux, macOS, or Windows via WSL2
 - GCC or Clang
-- SQLite development headers/library (`libsqlite3-dev` on Debian/Ubuntu)
+- SQLite development headers/library (`libsqlite3-dev` on Debian/Ubuntu)  
 - Make (optional; direct compiler command is provided)
 
 ## Run on Ubuntu / WSL2
